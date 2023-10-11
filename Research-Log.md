@@ -4,5 +4,6 @@ We'll also use multithreading-- one thread per client, which will help support o
 
 We'll have two scripts-- one being run once for the server, and one client-side script that each client will run to connect to the server.
 
-[https://www.geeksforgeeks.org/simple-chat-room-using-python/](Chat Room Example)
-[https://thepythoncode.com/article/make-a-chat-room-application-in-python](Other Example)
+[Example 1](https://www.geeksforgeeks.org/simple-chat-room-using-python/)
+
+[Example 2](https://thepythoncode.com/article/make-a-chat-room-application-in-python)
